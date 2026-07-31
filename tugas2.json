@@ -1,0 +1,72 @@
+[
+    {
+        "nama": "Kagura",
+        "jenis_kelamin": "Perempuan",
+        "asal_tempat": "Cadia Riverlands",
+        "role": "Mage",
+        "ras": "human",
+        "jenis_damage": "Magic Damage",
+        "senjata": "Seimei Umbrella"
+    },
+
+    {
+        "nama": "Hayabusa",
+        "jenis_kelamin": "Laki-laki",
+        "asal_tempat": "Cadia Riverlands",
+        "role": "Assassin",
+        "ras": "Human",
+        "jenis_damage": "Physical Damage",
+        "senjata": ["Ninjato", "Shuriken"]
+    },
+
+    {
+        "nama": "Lylia",
+        "jenis_kelamin": "Perempuan",
+        "asal_tempat": "Agelta Drylands",
+        "role": "Mage",
+        "ras": "Dark elf",
+        "jenis_damage": "Magic Damage",
+        "senjata": ["Magic Gloom", "Little Gloom"]
+    },
+
+    {
+        "nama": "Franco",
+        "jenis_kelamin": "Laki-laki",
+        "asal_tempat": "Northern Vale",
+        "role": "Tank",
+        "ras": "Human",
+        "jenis_damage": "Physical Damage",
+        "senjata": "Jangkar"
+    },
+
+    {
+        "nama": "Selena",
+        "jenis_kelamin": "Perempuan",
+        "asal_tempat": "Abyss",
+        "role": "Assassin/Mage",
+        "ras": "Dark elf/Abyssal Hybrid",
+        "jenis_damage": "Magic Damage",
+        "senjata": ["Abyssal Magic", "Abyssal Spear"]
+    },
+
+    {
+        "nama": "Lunox",
+        "jenis_kelamin": "Perempuan",
+        "asal_tempat": "Twiligt Orb",
+        "role": "Mage",
+        "ras": "Cosmic entity",
+        "jenis_damage": "Magic Damage",
+        "senjata": ["Kekuatan Cahaya", "Kekuatan Kegelapan"]
+    },
+
+    {
+        "nama": "Yu Zhong",
+        "jenis_kelamin": "Laki-laki",
+        "asal_tempat": "Cadia Riverlands",
+        "role": "Fighter",
+        "ras": "Dragonkin",
+        "jenis_damage": "Physical Damage",
+        "senjata": "Dragon Spear"
+    }
+
+]
